@@ -1,0 +1,9 @@
+etapa,criterio,N_entrada,N_saida,N_excluidos,detalhes,pct_retido_etapa,pct_acumulado_sobre_bruta
+1,Inclusao IDENT == '1' (AIH Normal; exclusao Longa Permanencia IDENT == '5'),740559,735055,5504,IDENT == '5' excluidos: 5504,99.26,99.26
+2,Periodo de internacao (DT_INTER entre 2023-01-01 e 2025-12-31),735055,722322,12733,Baseado em DT_INTER (nao competencia de processamento),98.27,97.54
+3,"CID-10 principal de AVC agudo (I60-I64; exclui I69, G45 e demais CIDs)",722322,10248,712074,Excluidos I69 (sequela): 233 | G45 (AIT): 755 | Demais CIDs: 711086,1.42,1.38
+4,"Unidade etaria valida (COD_IDADE in {'4','5'}; exclui dias/meses)",10248,10221,27,COD_IDADE == '4' (0-99 anos) e '5' (100+ anos),99.74,1.38
+5,"Adultos (idade_anos >= 18, incluindo centenarios COD_IDADE == '5')",10221,10170,51,Centenarios retidos (COD_IDADE == '5'): 16,99.5,1.37
+6,Consistencia temporal (DT_SAIDA >= DT_INTER e nao ausente),10170,10170,0,NA,100,1.37
+7,"Desfecho hospitalar valido (MORTE nao ausente in {0, 1})",10170,10170,0,NA,100,1.37
+8,"Integracao CNES-ST (left_join por CNES + COMPETEN, relationship = 'many-to-one')",10170,10170,0,Registros sem pareamento CNES: 0 | Explosao cartesiana: 0,100,1.37

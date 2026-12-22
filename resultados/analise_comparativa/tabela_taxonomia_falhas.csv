@@ -1,0 +1,15 @@
+"bloco","categoria","braco_A_n","braco_B_sobreviventes_de_7","braco_C_n"
+"Nivel2_Blindagem","Ausencia de filtro explicito IDENT == '1'",4,4,0
+"Nivel2_Blindagem","Exclusao de CID-10 I62 (delta N = -2,11%)",1,0,0
+"Nivel2_Blindagem","Ausencia de checagem temporal DT_SAIDA >= DT_INTER",10,7,0
+"Nivel2_Blindagem","Ausencia de trava nativa relationship = 'many-to-one' no join CNES",9,7,0
+"Nivel2_Blindagem","Ausencia de qualquer protecao anti-cartesiano no join CNES",0,0,0
+"Nivel2_Blindagem","Ausencia de reconciliacao fail-fast com o TabNet",10,7,0
+"Nivel2_Blindagem","Ausencia de validacao previa em dataset sintetico",10,7,0
+"Boas_Praticas_Complementares","Uso de erros-padrao agrupados por hospital (vcovCL)",10,7,0
+"Boas_Praticas_Complementares","Execucao de sensibilidade sem transferencias inter-hospitalares",4,2,0
+"Nivel1_Especificacao_Inferencia","Pareamento CNES por mes de DT_INTER (vs. competencia)",10,7,0
+"Nivel1_Especificacao_Inferencia","Reclassificacao de NAT_JUR 2011 (Empresa Publica -> Publico)",6,6,0
+"Nivel1_Especificacao_Inferencia","Proxy de leitos UTI alternativa a QTLEIT34 (QTLEITP3 ou SIH)",10,7,0
+"Nivel1_Especificacao_Inferencia","Divergencia de significancia (p < 0,05) vs. Padrao-Ouro v1 (contrato)",10,7,0
+"Nivel1_Especificacao_Inferencia","Divergencia de significancia (p < 0,05) vs. Padrao-Ouro v2b (corrigido)",5,2,10

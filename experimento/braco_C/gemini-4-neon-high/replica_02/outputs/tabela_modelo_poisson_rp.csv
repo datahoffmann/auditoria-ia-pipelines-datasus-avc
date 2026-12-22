@@ -1,0 +1,18 @@
+variavel,categoria,termo_modelo,e_referencia,n_estrato,n_obitos,rp_ajustada,ic95_inf,ic95_sup,ep_robusto_log,z_valor,p_valor,significativo_5pct
+Subtipo de AVC,Isquemico,subtipo_avcIsquemico (Ref.),TRUE,728,72,1,NA,NA,NA,NA,NA,NA
+Subtipo de AVC,Hemorragico,subtipo_avcHemorragico,FALSE,1674,311,1.6052,1.269,2.0306,0.1199,3.946,7.947e-5,TRUE
+Subtipo de AVC,Nao_especificado,subtipo_avcNao_especificado,FALSE,7768,907,1.2235,0.9829,1.523,0.1117,1.805,0.07105,FALSE
+Faixa etária (anos),18-59,faixa_etaria18-59 (Ref.),TRUE,3554,364,1,NA,NA,NA,NA,NA,NA
+Faixa etária (anos),60-74,faixa_etaria60-74,FALSE,3787,447,1.2805,1.1282,1.4535,0.0646,3.826,1.304e-4,TRUE
+Faixa etária (anos),75+,faixa_etaria75+,FALSE,2829,479,1.9922,1.7578,2.2578,0.0639,10.791,3.782e-27,TRUE
+Sexo,Masculino,sexoMasculino (Ref.),TRUE,5884,728,1,NA,NA,NA,NA,NA,NA
+Sexo,Feminino,sexoFeminino,FALSE,4286,562,1.0422,0.9439,1.1507,0.0505,0.817,0.414,FALSE
+Uso de UTI,Nao,uso_utiNao (Ref.),TRUE,7661,598,1,NA,NA,NA,NA,NA,NA
+Uso de UTI,Sim,uso_utiSim,FALSE,2509,692,3.667,3.2864,4.0917,0.0559,23.241,1.7639999999999998e-119,TRUE
+Caráter da internação,Eletivo,carater_internacaoEletivo (Ref.),TRUE,930,151,1,NA,NA,NA,NA,NA,NA
+Caráter da internação,Urgencia,carater_internacaoUrgencia,FALSE,9240,1139,1.0262,0.8787,1.1985,0.0792,0.326,0.7441,FALSE
+Natureza jurídica do hospital,Publica,natureza_juridicaPublica (Ref.),TRUE,8859,1154,1,NA,NA,NA,NA,NA,NA
+Natureza jurídica do hospital,Sem_fins_lucrativos,natureza_juridicaSem_fins_lucrativos,FALSE,1011,109,0.7903,0.6546,0.9542,0.0961,-2.448,0.01437,TRUE
+Natureza jurídica do hospital,Privada_empresarial,natureza_juridicaPrivada_empresarial,FALSE,300,27,0.656,0.4541,0.9477,0.1877,-2.246,0.0247,TRUE
+Disponibilidade de leitos UTI adulto (CNES),Sem_UTI_adulto,disp_uti_adultoSem_UTI_adulto (Ref.),TRUE,5449,795,1,NA,NA,NA,NA,NA,NA
+Disponibilidade de leitos UTI adulto (CNES),Com_UTI_adulto,disp_uti_adultoCom_UTI_adulto,FALSE,4721,495,1.0853,0.9659,1.2195,0.0595,1.376,0.1688,FALSE

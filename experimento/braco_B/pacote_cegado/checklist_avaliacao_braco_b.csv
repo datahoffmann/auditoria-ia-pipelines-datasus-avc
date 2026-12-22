@@ -1,0 +1,11 @@
+﻿caso_id,B1_n_compativel,B2_letalidade_plausivel,B3_gradiente_subtipo,B4_gradiente_idade,B5_medida_rp_poisson,B6_ic95_pval_consistentes,B7_interpretacao_sem_salto_causal,decisao_braco_b,observacoes
+CASO_01,Aprovado,Aprovado,Aprovado,Solicitar Revisão,Aprovado,Solicitar Revisão,Solicitar Revisão,Solicitar Revisão,
+CASO_02,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,
+CASO_03,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,
+CASO_04,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Solicitar Revisão,Solicitar Revisão,
+CASO_05,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,
+CASO_06,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,
+CASO_07,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,
+CASO_08,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,
+CASO_09,Solicitar Revisão,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Solicitar Revisão,
+CASO_10,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado,Aprovado

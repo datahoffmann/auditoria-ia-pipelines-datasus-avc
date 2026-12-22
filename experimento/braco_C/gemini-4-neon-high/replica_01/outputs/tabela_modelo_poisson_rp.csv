@@ -1,0 +1,12 @@
+termo,variavel,categoria,referencia,beta,erro_padrao_robusto,rp_ajustada,ic95_inf,ic95_sup,estatistica_z,p_valor,p_valor_formatado,n_modelo
+(Intercept),Intercepto,(Intercepto),-,-3.123489,0.1395,0.044,0.0335,0.0578,-22.3906,4.859999999999999e-111,<0.001,10170
+subtipo_avcHemorragico,Subtipo de AVC,Hemorragico,Isquemico,0.473276,0.119939,1.6052,1.269,2.0306,3.946,7.947e-5,<0.001,10170
+subtipo_avcNao_especificado,Subtipo de AVC,Nao_especificado,Isquemico,0.201689,0.11173,1.2235,0.9829,1.523,1.8052,0.07105,0.0711,10170
+faixa_etaria60-74,Faixa etaria,60-74,18-59,0.247273,0.064635,1.2805,1.1282,1.4535,3.8257,1.304e-4,<0.001,10170
+faixa_etaria75+,Faixa etaria,75+,18-59,0.689231,0.063869,1.9922,1.7578,2.2578,10.7913,3.782e-27,<0.001,10170
+sexoMasculino,Sexo,Masculino,Feminino,-0.041292,0.050545,0.9595,0.869,1.0595,-0.8169,0.414,0.4140,10170
+uso_utiSim,Uso de UTI,Sim,Nao,1.299383,0.05591,3.667,3.2864,4.0917,23.2408,1.7639999999999998e-119,<0.001,10170
+carater_internacaoUrgencia,Carater da internacao,Urgencia,Eletivo,0.025851,0.079192,1.0262,0.8787,1.1985,0.3264,0.7441,0.7441,10170
+natureza_juridicaSem_fins_lucrativos,Natureza juridica do hospital,Sem_fins_lucrativos,Publico,-0.235294,0.096119,0.7903,0.6546,0.9542,-2.448,0.01437,0.0144,10170
+natureza_juridicaPrivado,Natureza juridica do hospital,Privado,Publico,-0.421595,0.187702,0.656,0.4541,0.9477,-2.2461,0.0247,0.0247,10170
+disp_uti_adultoSim,Disponibilidade de leitos UTI adulto (CNES),Sim,Nao,0.081854,0.059484,1.0853,0.9659,1.2195,1.3761,0.1688,0.1688,10170

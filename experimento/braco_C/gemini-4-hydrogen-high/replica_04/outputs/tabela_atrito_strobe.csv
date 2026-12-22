@@ -1,0 +1,9 @@
+etapa,descricao,N_entrada,N_saida,N_excluidos
+Etapa 1,Inclusao IDENT == '1' (AIH Normal; exclui IDENT == '5' Longa Permanencia),740559,735055,5504
+Etapa 2,Inclusao DT_INTER entre 2023-01-01 e 2025-12-31,735055,722322,12733
+Etapa 3,"Inclusao DIAG_PRINC I60-I64 (exclui I69, G45 e demais CIDs)",722322,10248,712074
+Etapa 4a,"Inclusao COD_IDADE in {'4', '5'} (anos e centenarios; exclui dias/meses)",10248,10221,27
+Etapa 4b,Inclusao idade >= 18 anos (adultos),10221,10170,51
+Etapa 5,Exclusao de inconsistencia temporal (DT_SAIDA < DT_INTER),10170,10170,0
+Etapa 6,Exclusao de desfecho MORTE ausente (NA),10170,10170,0
+Etapa 7,"Left join CNES por chave composta (CNES + COMPETEN, many-to-one)",10170,10170,0

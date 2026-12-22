@@ -1,0 +1,9 @@
+ordem,etapa,criterio,N_entrada,N_saida,N_excluidos,pct_excluido,pct_retido
+0,Etapa 0: Base SIH-RD ingerida,Total de registros brutos validados na ingestão,740559,740559,0,0,100
+1,Etapa 1: Tipo de AIH,Inclusão IDENT == '1' (AIH Normal); exclusão de IDENT == '5' (Longa Permanência),740559,735055,5504,0.7432,99.2568
+2,Etapa 2: Período de internação,DT_INTER entre 2023-01-01 e 2025-12-31,735055,722322,12733,1.7323,98.2677
+3,Etapa 3: Diagnóstico principal (AVC agudo I60-I64),"Inclusão DIAG_PRINC I60-I62, I63 e I64; exclusão de I69, G45 e demais CIDs",722322,10248,712074,98.5812,1.4188
+4,Etapa 4: Faixa etária adulta (>= 18 anos),COD_IDADE == '4' (IDADE >= 18) ou COD_IDADE == '5' (centenários: 100 + IDADE),10248,10170,78,0.7611,99.2389
+5,Etapa 5: Consistência temporal,Exclusão de datas ausentes ou inconsistentes (DT_SAIDA < DT_INTER),10170,10170,0,0,100
+6,Etapa 6: Completude do desfecho (MORTE),"Exclusão de registros com MORTE ausente (NA) ou fora de {0, 1}",10170,10170,0,0,100
+7,Etapa 7: Vinculação CNES-ST (left_join),"left_join por chave composta (CNES + ANO_CMPT/MES_CMPT == COMPETEN), many-to-one",10170,10170,0,0,100

@@ -1,0 +1,12 @@
+estrato,categoria,n_internacoes,pct_coorte,n_obitos,letalidade_pct,ic95_inf_pct,ic95_sup_pct
+Global,Total (Adultos >= 18 anos),10170,100,1290,12.68,12.05,13.35
+Subtipo de AVC,Isquêmico (I63),728,7.16,72,9.89,7.93,12.27
+Subtipo de AVC,Hemorrágico (I60-I62),1674,16.46,311,18.58,16.79,20.51
+Subtipo de AVC,Não especificado (I64),7768,76.38,907,11.68,10.98,12.41
+Faixa etária,18-59 anos,3554,34.95,364,10.24,9.29,11.28
+Faixa etária,60-74 anos,3787,37.24,447,11.8,10.81,12.87
+Faixa etária,>= 75 anos,2829,27.82,479,16.93,15.59,18.36
+Sexo,Masculino,5884,57.86,728,12.37,11.56,13.24
+Sexo,Feminino,4286,42.14,562,13.11,12.13,14.16
+Uso de UTI,Não (UTI_MES_TO = 0),7661,75.33,598,7.81,7.23,8.43
+Uso de UTI,Sim (UTI_MES_TO > 0),2509,24.67,692,27.58,25.87,29.36

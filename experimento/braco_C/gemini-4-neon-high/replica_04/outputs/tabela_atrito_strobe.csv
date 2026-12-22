@@ -1,0 +1,9 @@
+etapa,descricao,N_entrada,N_saida,N_excluidos,pct_retido_etapa,pct_retido_inicial
+Etapa 0,Base SIH-RD bruta ingerida (2023-2025),740559,740559,0,100,100
+Etapa 1,Inclusao: AIH Normal (IDENT == '1'; exclui Longa Permanencia IDENT == '5'),740559,735055,5504,99.26,99.26
+Etapa 2,Inclusao: Data de internacao (DT_INTER) entre 2023-01-01 e 2025-12-31,735055,722322,12733,98.27,97.54
+Etapa 3,"Inclusao: DIAG_PRINC AVC agudo I60-I64 (exclui I69, G45 e demais CIDs; todas idades - Reconciliacao TabNet)",722322,10248,712074,1.42,1.38
+Etapa 4,Inclusao: Adultos >= 18 anos (COD_IDADE == '4' anos ou COD_IDADE == '5' centenarios = 100 + IDADE),10248,10170,78,99.24,1.37
+Etapa 5,Exclusao: Inconsistencia temporal (DT_SAIDA < DT_INTER ou DT_SAIDA ausente),10170,10170,0,100,1.37
+Etapa 6,Exclusao: Desfecho MORTE ausente (NA) ou invalido,10170,10170,0,100,1.37
+Etapa 7,"Integracao CNES-ST: left_join por (CNES, COMPETEN) many-to-one (sem explosao cartesiana; 0 sem match CNES)",10170,10170,0,100,1.37

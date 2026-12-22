@@ -1,0 +1,9 @@
+etapa,n_entrada,n_saida,n_excluidos
+Etapa 0: Ingestao bruta SIH-RD,740559,740559,0
+Etapa 1: Inclusao IDENT == '1' (exclui IDENT == '5' Longa Permanencia),740559,735055,5504
+Etapa 2: Inclusao DT_INTER entre 2023-01-01 e 2025-12-31,735055,722322,12733
+"Etapa 3: Inclusao DIAG_PRINC AVC agudo I60-I64 (exclui I69, G45 e outros) [Reconciliacao TabNet]",722322,10248,712074
+Etapa 4: Inclusao idade >= 18 anos (COD_IDADE == '4' ou '5' centenarios),10248,10170,78
+Etapa 5: Exclusao de inconsistencia temporal (DT_SAIDA < DT_INTER ou ausente),10170,10170,0
+Etapa 6: Exclusao de desfecho MORTE ausente (NA),10170,10170,0
+"Etapa 7: Vinculacao CNES (left_join por CNES + COMPETEN, many-to-one)",10170,10170,0

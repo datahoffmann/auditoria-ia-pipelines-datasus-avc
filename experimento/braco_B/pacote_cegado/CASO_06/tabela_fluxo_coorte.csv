@@ -1,0 +1,6 @@
+"etapa","n_registros","excluidos_etapa"
+"Total de registros no SIH-RD MT (competências 2023-2025)",740559,0
+"AIH tipo 1 (Normal; excluídas AIH tipo 5 de longa permanência)",735055,5504
+"Diagnóstico principal de AVC agudo (CID-10 I60-I64)",10539,724516
+"Data de internação (DT_INTER) entre 01/01/2023 e 31/12/2025",10248,291
+"Adultos (>= 18 anos, decodificando COD_IDADE 4 e 5) — Coorte analítica final",10170,78

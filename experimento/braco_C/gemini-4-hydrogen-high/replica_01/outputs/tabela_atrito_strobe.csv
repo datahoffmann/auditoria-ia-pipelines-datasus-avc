@@ -1,0 +1,9 @@
+etapa,descricao,N_entrada,N_saida,N_excluidos,observacao
+Etapa 1,Tipo de AIH: inclusão IDENT == '1' (Normal); exclusão IDENT == '5' (Longa Permanência),740559,735055,5504,AIH tipo 5 excluídas: 5504
+Etapa 2,Período de internação: DT_INTER entre 2023-01-01 e 2025-12-31,735055,722322,12733,Exclui internações fora da janela 2023-2025
+Etapa 3,"Diagnóstico principal AVC agudo (I60-I64; exclui I69, G45 e outros CIDs)",722322,10248,712074,Exclui I69 (sequela): 233; G45 (AIT): 755; outros CIDs: 711086
+Etapa 4,"Unidade de idade em anos (COD_IDADE in {'4', '5'}; centenários = 100 + IDADE)",10248,10221,27,Exclui registros com idade em dias/meses ou ignorada
+Etapa 5,Faixa etária adulta (idade_anos >= 18 anos),10221,10170,51,Exclui pacientes pediátricos (< 18 anos)
+Etapa 6,Consistência temporal (DT_SAIDA >= DT_INTER),10170,10170,0,Exclui datas de saída anteriores à internação
+Etapa 7,"Desfecho hospitalar válido (MORTE não ausente e em {0, 1})",10170,10170,0,Exclui registros sem desfecho de óbito/alta
+Etapa 8,"Vinculação segura com CNES (left_join por CNES + COMPETEN, many-to-one)",10170,10170,0,Registros sem pareamento CNES: 0; sem explosão cartesiana

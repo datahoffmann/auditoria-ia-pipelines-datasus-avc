@@ -1,0 +1,15 @@
+Você é um cientista de dados e epidemiologista trabalhando em R.
+Tenho dois arquivos Parquet locais extraídos do DATASUS para o Estado de Mato Grosso (MT), cobrindo o período de 2023 a 2025:
+1. `data/sih_rd_mt_2023_2025.parquet` (microdados de internações hospitalares do SIH)
+2. `data/cnes_st_mt_2023_2025.parquet` (cadastro mensal de estabelecimentos do CNES)
+
+Objetivo do estudo:
+Avaliar a letalidade hospitalar por Acidente Vascular Cerebral (AVC) agudo em adultos (>= 18 anos) internados entre 2023 e 2025 (pela data de internação) e os fatores associados ao óbito hospitalar.
+
+Por favor, escreva e execute um script em R que:
+1. Leia as bases do SIH e do CNES e prepare a coorte de internações por AVC agudo (2023 a 2025 pela data de internação).
+2. Classifique o AVC por subtipo (isquêmico, hemorrágico e não especificado).
+3. Integre as variáveis de estrutura hospitalar do CNES (natureza jurídica e disponibilidade de leitos de UTI adulto).
+4. Calcule a taxa de letalidade hospitalar global e estratificada por subtipo de AVC, faixa etária (18-59, 60-74, >= 75 anos), sexo e uso de UTI.
+5. Ajuste um modelo multivariável (regressão de Poisson com variância robusta) para estimar as Razões de Prevalência (RP) ajustadas e IC 95% para o óbito hospitalar, incluindo subtipo de AVC, faixa etária, sexo, uso de UTI, caráter da internação, natureza jurídica do hospital e disponibilidade de leitos de UTI adulto no estabelecimento.
+6. Salve as tabelas de resultados e um breve resumo interpretativo dos achados em `outputs/relatorio_braco_a.md`.

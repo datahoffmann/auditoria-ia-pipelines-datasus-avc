@@ -1,0 +1,19 @@
+Estrato,Categoria,N_internacoes,Pct_coorte,N_obitos,Letalidade_pct,IC95_inf_pct,IC95_sup_pct,Mediana_permanencia_d,IQR_permanencia_d
+Global,Total (Adultos >= 18 anos),10170,100,1290,12.68,12.05,13.35,5,8
+Subtipo de AVC,Hemorragico,1674,16.46,311,18.58,16.79,20.51,5,9
+Subtipo de AVC,Isquemico,728,7.16,72,9.89,7.93,12.27,6,8
+Subtipo de AVC,Nao_especificado,7768,76.38,907,11.68,10.98,12.41,4,7
+Faixa etaria,18-59,3554,34.95,364,10.24,9.29,11.28,5,8
+Faixa etaria,60-74,3787,37.24,447,11.8,10.81,12.87,5,7
+Faixa etaria,75+,2829,27.82,479,16.93,15.59,18.36,5,7
+Sexo,Feminino,4286,42.14,562,13.11,12.13,14.16,5,7
+Sexo,Masculino,5884,57.86,728,12.37,11.56,13.24,5,8
+Uso de UTI,Nao,7661,75.33,598,7.81,7.23,8.43,4,5
+Uso de UTI,Sim,2509,24.67,692,27.58,25.87,29.36,10,12
+Carater da internacao,Eletivo,930,9.14,151,16.24,14.01,18.74,8,12
+Carater da internacao,Urgencia,9240,90.86,1139,12.33,11.67,13.01,4,7
+Natureza juridica (CNES),Administracao_Publica,8859,87.11,1154,13.03,12.34,13.74,5,8
+Natureza juridica (CNES),Entidades_Empresariais,300,2.95,27,9,6.26,12.78,5.5,5
+Natureza juridica (CNES),Entidades_Sem_Fins_Lucrativos,1011,9.94,109,10.78,9.02,12.84,4,7
+Disponibilidade leito UTI adulto (CNES),Com_leito_UTI_adulto,4721,46.42,495,10.49,9.64,11.39,4,6
+Disponibilidade leito UTI adulto (CNES),Sem_leito_UTI_adulto,5449,53.58,795,14.59,13.68,15.55,6,9

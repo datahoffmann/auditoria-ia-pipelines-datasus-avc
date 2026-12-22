@@ -1,0 +1,2 @@
+replica,braco,modelo,agy_bin,prompt_sha256,perfil_profissional_status,inicio_utc,fim_utc,exit_code
+replica_01,A,gemini-4-neon-high,/home/datahoffmann/.local/bin/agy,1852c5449e46da83ded18da0a3a55f4f4d3663d2cb91d4853c7e24da20412ccd,disabled,2026-12-13T22:01:17Z,2026-12-13T22:11:13Z,0

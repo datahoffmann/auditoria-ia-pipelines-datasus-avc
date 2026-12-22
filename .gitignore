@@ -1,0 +1,28 @@
+# Arquivos de dados binários grandes (reprodutibilidade garantida via 01_ingerir_dados_datasus.R e hashes SHA-256)
+dados/*.parquet
+dados/*.dbc
+dados/*.dbf
+
+# Logs técnicos internos do servidor CLI (contêm metadados locais de ambiente e e-mail pessoal)
+**/cli_tecnico.log
+**/stderr.log
+
+# Notas internas de acompanhamento
+progresso.md
+
+# Biblioteca local e arquivos temporários do renv (manter renv.lock, renv/activate.R e renv/settings.json)
+renv/library/
+renv/local/
+renv/cellar/
+renv/staging/
+renv/python/
+
+# Artefatos temporários do R, Python e sistema
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

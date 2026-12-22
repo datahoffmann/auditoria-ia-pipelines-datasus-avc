@@ -1,0 +1,7 @@
+"etapa","n_entrada","n_saida","n_excluido"
+"1. AIH tipo Normal (IDENT == '1')",740559,735055,5504
+"2. Recorte temporal (2023-01-01 a 2025-12-31)",735055,722322,12733
+"3. Diagnóstico principal de AVC agudo (CID-10 I60-I64)",722322,10248,712074
+"4. Adultos >= 18 anos (COD_IDADE '4' >= 18 ou '5' centenários)",10248,10170,78
+"5. Consistência temporal (DT_SAIDA >= DT_INTER)",10170,10170,0
+"6. Desfecho óbito válido (MORTE em {0, 1})",10170,10170,0

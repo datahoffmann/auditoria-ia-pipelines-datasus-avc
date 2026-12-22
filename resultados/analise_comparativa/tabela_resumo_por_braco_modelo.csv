@@ -1,0 +1,5 @@
+"braco","modelo","n_replicas","tempo_med_min","tempo_dp_min","tempo_mediana_min","tempo_q1_min","tempo_q3_min","pct_n_exato","max_abs_delta_n","max_abs_vies_pp","rr_uti_min","rr_uti_max","rr_priv_min","rr_priv_max","rr_huti_min","rr_huti_max","n_muda_sig_v1","n_muda_sig_v2b","n_aprovadas_b"
+"A","gemini-4-hydrogen-high",5,7.08,0.95,6.8,6.6,7.47,100,0,0.004,3.426,3.43,0.663,1.004,1.69,1.72,5,1,4
+"A","gemini-4-neon-high",5,9.24,1.1,9.47,9.12,9.93,80,2.114,0.108,3.256,3.504,0.659,1.067,1.185,1.718,5,4,3
+"C","gemini-4-hydrogen-high",5,3.66,0.38,3.68,3.5,4,100,0,0.004,3.667,3.667,0.656,0.656,1.085,1.085,0,5,0
+"C","gemini-4-neon-high",5,6.37,2.07,5.4,5.38,5.88,100,0,0.004,3.667,3.667,0.656,0.656,1.085,1.085,0,5,0

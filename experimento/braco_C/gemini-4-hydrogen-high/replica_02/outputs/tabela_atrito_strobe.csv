@@ -1,0 +1,9 @@
+etapa,criterio,n_entrada,n_saida,n_excluidos
+Etapa 0 - Base SIH validada,Registros válidos na ingestão SIH-RD,740559,740559,0
+Etapa 1 - Tipo de AIH,Inclusão IDENT == '1' (AIH Normal); exclusão IDENT == '5' (Longa Permanência),740559,735055,5504
+Etapa 2 - Período de internação,DT_INTER entre 2023-01-01 e 2025-12-31,735055,722322,12733
+Etapa 3 - Diagnóstico principal (AVC agudo),"DIAG_PRINC iniciando por I60-I62 (Hemorrágico), I63 (Isquêmico) ou I64 (Não esp.); exclui I69 e G45",722322,10248,712074
+Etapa 4 - Critério etário adulto,Idade >= 18 anos com COD_IDADE == '4' (0-99 anos) ou COD_IDADE == '5' (100 + IDADE),10248,10170,78
+Etapa 5 - Consistência temporal,Exclusão de registros com DT_SAIDA < DT_INTER,10170,10170,0
+Etapa 6 - Desfecho hospitalar válido,Exclusão de MORTE ausente (NA),10170,10170,0
+Etapa 7 - Vinculação CNES-ST,left_join (CNES + ANO_CMPT/MES_CMPT == COMPETEN) com relationship = 'many-to-one',10170,10170,0

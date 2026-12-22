@@ -1,0 +1,14 @@
+Package: auditoriaIaAvcDatasus
+Title: Auditoria Upstream vs Downstream de Agentes de IA em Dados do DATASUS (AVC 2022-2024)
+Version: 0.1.0
+Description: Infraestrutura reprodutivel do estudo metodologico experimental sobre pipelines em R aplicados ao SIH e CNES/DATASUS.
+Imports:
+    arrow,
+    assertr,
+    broom,
+    dplyr,
+    lmtest,
+    lubridate,
+    microdatasus,
+    sandwich,
+    tibble

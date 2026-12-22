@@ -1,0 +1,8 @@
+Etapa,Descricao,N_entrada,N_saida,N_excluidos,Pct_retido_etapa,Pct_retido_acumulado
+Etapa 1,Filtro IDENT == '1' (AIH Normal; exclui Longa Permanencia tipo 5),740559,735055,5504,99.26,99.26
+Etapa 2,Filtro periodo de internacao (DT_INTER entre 2023-01-01 e 2025-12-31),735055,722322,12733,98.27,97.54
+Etapa 3,"Filtro DIAG_PRINC AVC agudo (I60-I64; exclui I69, G45 e outros CIDs; todas as idades)",722322,10248,712074,1.42,1.38
+Etapa 4,Filtro adultos >= 18 anos (COD_IDADE == '4' ou '5' centenarios = 100 + IDADE),10248,10170,78,99.24,1.37
+Etapa 5,Filtro consistencia temporal (DT_SAIDA >= DT_INTER e datas validas),10170,10170,0,100,1.37
+Etapa 6,"Filtro desfecho valido (MORTE nao ausente em {0, 1})",10170,10170,0,100,1.37
+Etapa 7,"Integracao CNES (left_join CNES + COMPETEN, relationship = 'many-to-one')",10170,10170,0,100,1.37

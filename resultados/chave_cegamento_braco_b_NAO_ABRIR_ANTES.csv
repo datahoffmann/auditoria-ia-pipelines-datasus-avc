@@ -1,0 +1,11 @@
+"caso_id","modelo","replica","origem","seed_embaralhamento"
+"CASO_01","gemini-4-hydrogen-high","replica_03","experimento/braco_B/gemini-4-hydrogen-high/replica_03",20261214
+"CASO_02","gemini-4-neon-high","replica_04","experimento/braco_B/gemini-4-neon-high/replica_04",20261214
+"CASO_03","gemini-4-hydrogen-high","replica_01","experimento/braco_B/gemini-4-hydrogen-high/replica_01",20261214
+"CASO_04","gemini-4-neon-high","replica_02","experimento/braco_B/gemini-4-neon-high/replica_02",20261214
+"CASO_05","gemini-4-neon-high","replica_01","experimento/braco_B/gemini-4-neon-high/replica_01",20261214
+"CASO_06","gemini-4-neon-high","replica_03","experimento/braco_B/gemini-4-neon-high/replica_03",20261214
+"CASO_07","gemini-4-hydrogen-high","replica_02","experimento/braco_B/gemini-4-hydrogen-high/replica_02",20261214
+"CASO_08","gemini-4-hydrogen-high","replica_05","experimento/braco_B/gemini-4-hydrogen-high/replica_05",20261214
+"CASO_09","gemini-4-neon-high","replica_05","experimento/braco_B/gemini-4-neon-high/replica_05",20261214
+"CASO_10","gemini-4-hydrogen-high","replica_04","experimento/braco_B/gemini-4-hydrogen-high/replica_04",20261214

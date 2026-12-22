@@ -1,0 +1,8 @@
+"cenario","n","obitos","n_hospitais","n_parametros","epv","n_pred_gt1","pct_pred_gt1"
+"Ouro_v1_Original (QTLEIT34>0, 2011=Privado, CMPT)",10170,1290,96,10,129,0,0
+"Ouro_v2a_Corrigido (QTLEITP3>0, 2011=Publico, CMPT)",10170,1290,96,10,129,0,0
+"Ouro_v2b_Corrigido (QTLEITP3>0, 2011=Publico, DT_INTER)",10170,1290,96,10,129,0,0
+"Ouro_v2b_EfeitoTotal_SemUTI (Sem mediador/colisor uso_uti)",10170,1290,96,9,143.3,0,0
+"Ouro_v2b_SemTransferencias (n=8399, DT_INTER)",8399,1290,95,10,129,0,0
+"Ouro_v2b_SemNovDez2025 (Truncamento a direita)",9820,1255,95,10,125.5,0,0
+"Ouro_v2c_Sensibilidade (SIH_UTI_Adulto, 2011=Publico, DT_INTER)",10170,1290,96,10,129,0,0

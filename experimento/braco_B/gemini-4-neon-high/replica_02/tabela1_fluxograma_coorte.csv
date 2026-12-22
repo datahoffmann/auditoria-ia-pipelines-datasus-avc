@@ -1,0 +1,8 @@
+etapa,n
+"Total de AIHs no SIH-RD (MT, competências 2023-2025)",740559
+Internações com diagnóstico principal de AVC agudo (CID-10 I60-I64),10539
+Exclusão: data de internação fora do período 2023-2025 (internados em 2022),-291
+Internações por AVC agudo com data de internação em 2023-2025,10248
+Exclusão: menores de 18 anos,-78
+"Coorte analítica final (adultos >= 18 anos, AVC agudo, 2023-2025)",10170
+Internações com linkage bem-sucedido ao CNES-ST e dados completos,10170

@@ -1,0 +1,26 @@
+{
+  "title": "Auditoria upstream versus downstream de agentes de inteligência artificial em pipelines epidemiológicos em R com dados do DATASUS: estudo experimental controlado sobre letalidade hospitalar por acidente vascular cerebral em Mato Grosso (2023 a 2025)",
+  "upload_type": "software",
+  "description": "Pacote completo de reprodutibilidade e ciência aberta (protocolo, prompts congelados, scripts R/Python auditados, renv.lock, 20 réplicas experimentais isoladas dos Braços A e C, dossiê cegado do Braço B, tabelas consolidadas, figuras 300 DPI e manuscrito preprint em .md e .docx) do estudo experimental controlado sobre governança de agentes de IA em pipelines epidemiológicos com microdados do SUS (SIH-RD e CNES-ST de Mato Grosso, 2023 a 2025).",
+  "creators": [
+    {
+      "name": "Hoffmann-Santos, Hugo Dias",
+      "affiliation": "Curso de Medicina, UNIVAG Centro Universitário, Várzea Grande, MT, Brasil",
+      "orcid": "0000-0001-9612-9164"
+    }
+  ],
+  "keywords": [
+    "Inteligência Artificial",
+    "Agentes LLM",
+    "Epidemiologia",
+    "DATASUS",
+    "SIH-RD",
+    "CNES-ST",
+    "Acidente Vascular Cerebral",
+    "Reprodutibilidade dos Resultados",
+    "Engenharia de Pipelines em R"
+  ],
+  "language": "por",
+  "access_right": "open",
+  "license": "MIT"
+}

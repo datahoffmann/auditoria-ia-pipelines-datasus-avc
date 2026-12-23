@@ -73,7 +73,7 @@ renv::restore()
 
 ```bash
 Rscript scripts/01_ingerir_dados_datasus.R
-sha256sum -c dados/checksums_sha256.txt
+(cd dados && sha256sum -c checksums_sha256.txt)
 ```
 
 ### 3. Reexecutar todas as análises, figuras e manuscrito (Zero Hardcoding)
